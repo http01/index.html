@@ -309,13 +309,18 @@ border-bottom:1px solid #ddd;
 Secure Banking Experience
 </p>
 
-<!-- WELCOME -->
+</div>
+
+
+  <!-- WELCOME -->
 
 <div id="welcome" class="page">
 
 <div class="hero">
 
-<h1>Welcome To LLOYD'S BANK</h1>
+<h1>
+Welcome To LLOYD'S BANK
+</h1>
 
 <p>
 Modern Banking for Everyone
@@ -327,34 +332,61 @@ Modern Banking for Everyone
 Sign In
 </button>
 
+
 <button onclick="showPage('register')">
 Open Account
 </button>
 
-</div>
-
-
-<div class="card">
-
-<h2>Banking Services</h2>
-
-<p>Savings Accounts</p>
-<p>Transfers</p>
-<p>Debit Cards</p>
-<p>Notifications</p>
 
 </div>
 
 
 <div class="card">
 
-<h2>Security Features</h2>
+<h2>
+Banking Services
+</h2>
 
-<p>Two Factor Authentication</p>
-<p>Encryption</p>
-<p>Activity Monitoring</p>
+<p>
+Savings Accounts
+</p>
+
+<p>
+Transfers
+</p>
+
+<p>
+Debit Cards
+</p>
+
+<p>
+Notifications
+</p>
 
 </div>
+
+
+
+<div class="card">
+
+<h2>
+Security Features
+</h2>
+
+<p>
+Two Factor Authentication
+</p>
+
+<p>
+Encryption
+</p>
+
+<p>
+Activity Monitoring
+</p>
+
+</div>
+
 
 
 <button onclick="toggleDarkMode()">
@@ -366,96 +398,149 @@ Toggle Dark Mode
 
 
 
+
+
 <!-- REGISTER -->
 
 <div id="register" class="page">
 
 
-<h2>Open Account</h2>
+<h2>
+Open Account
+</h2>
 
 
 <input id="fname" placeholder="First Name">
 
+
 <input id="mname" placeholder="Middle Name">
+
 
 <input id="lname" placeholder="Last Name">
 
 
-<input id="ownerUsername"
+
+<input 
+id="ownerUsername"
 placeholder="Owner Username">
 
 
-<input id="email"
+
+<input 
+id="email"
 placeholder="Email">
 
 
-<input id="phone"
+
+<input 
+id="phone"
 placeholder="Phone Number">
 
 
-<h2>Account Type</h2>
+
+
+
+<h2>
+Account Type
+</h2>
+
 
 
 <select id="accountType"
 onchange="toggleJointFields()">
 
 
+
 <option value="single">
+
 Single Account
+
 </option>
+
 
 
 <option value="joint">
+
 Joint Account
+
 </option>
+
 
 
 </select>
 
 
 
+
+
+
 <div id="jointSection" style="display:none;">
 
 
-<input id="jointFirstName"
+
+<input 
+id="jointFirstName"
 placeholder="Joint Holder First Name">
 
 
-<input id="jointMiddleName"
+
+<input 
+id="jointMiddleName"
 placeholder="Joint Holder Middle Name">
 
 
-<input id="jointLastName"
+
+<input 
+id="jointLastName"
 placeholder="Joint Holder Last Name">
 
 
-<input id="jointUsername"
+
+<input 
+id="jointUsername"
 placeholder="Joint Username">
 
 
-<input id="jointPhone"
+
+<input 
+id="jointPhone"
 placeholder="Joint Holder Phone Number">
+
 
 
 </div>
 
 
 
-<input id="address"
+
+
+
+<input 
+id="address"
 placeholder="Address">
 
 
-<input type="date" id="dob">
+
+<input 
+type="date"
+id="dob">
 
 
-<input type="password"
+
+<input 
+type="password"
 id="password"
 placeholder="Password">
 
 
-<input type="password"
+
+<input 
+type="password"
 id="confirm"
 placeholder="Confirm Password">
+
+
+
 
 
 <label>
@@ -467,7 +552,10 @@ Accept Terms & Conditions
 </label>
 
 
+
 <br><br>
+
+
 
 
 <button onclick="registerUser()">
@@ -477,11 +565,15 @@ Create Account
 </button>
 
 
+
+
+
 <button onclick="showPage('welcome')">
 
 Back
 
 </button>
+
 
 
 </div>
@@ -490,22 +582,30 @@ Back
 
 
 
-<!-- LOGIN -->
 
+
+<!-- LOGIN -->
 
 <div id="login" class="page">
 
 
-<h2>Secure Login</h2>
+<h2>
+Secure Login
+</h2>
 
 
-<input id="loginUsername"
+
+<input 
+id="loginUsername"
 placeholder="Username">
 
 
-<input type="password"
+
+<input 
+type="password"
 id="loginPass"
 placeholder="Password">
+
 
 
 <label>
@@ -517,7 +617,10 @@ Remember Me
 </label>
 
 
+
 <br>
+
+
 
 
 <button onclick="loginUser()">
@@ -527,11 +630,14 @@ Login
 </button>
 
 
+
 <p>
 
 Forgot Password?
 
 </p>
+
+
 
 
 <button onclick="showPage('welcome')">
@@ -541,7 +647,10 @@ Back
 </button>
 
 
+
 </div>
+
+
 
 
 
@@ -549,14 +658,18 @@ Back
 
 <!-- TRANSFER PAGE -->
 
-
 <div id="transferPage" class="page">
 
 
-<h2>💸 Transfer Money</h2>
+<h2>
+💸 Transfer Money
+</h2>
+
+
 
 
 <div class="card">
+
 
 
 <input
@@ -564,9 +677,11 @@ id="receiverName"
 placeholder="Receiver Name">
 
 
+
 <input
 id="receiverBank"
 placeholder="Bank Name">
+
 
 
 <input
@@ -574,9 +689,11 @@ id="receiverAccount"
 placeholder="Account Number">
 
 
+
 <input
 id="transferAmount"
 placeholder="Amount">
+
 
 
 <button onclick="submitTransfer()">
@@ -586,7 +703,9 @@ Send Transfer
 </button>
 
 
+
 <br><br>
+
 
 
 <button onclick="showPage('dashboard')">
@@ -596,15 +715,13 @@ Back To Dashboard
 </button>
 
 
-</div>
-
 
 </div>
+
+
 </div>
 
-
-<!-- DASHBOARD -->
-
+  <!-- DASHBOARD -->
 
 <div id="dashboard" class="page">
 
@@ -703,6 +820,7 @@ src="https://via.placeholder.com/100"
 class="profile-pic">
 
 
+
 <label for="profileUpload"
 class="plus-btn">
 
@@ -759,10 +877,8 @@ style="text-align:center;">
 </div>
 
 
-<p style="font-weight:normal;">
-
+<p>
 Current Balance
-
 </p>
 
 
@@ -789,6 +905,7 @@ Current Balance
 
 
 
+
 <div class="card"
 style="text-align:center;">
 
@@ -800,10 +917,8 @@ style="text-align:center;">
 </div>
 
 
-<p style="font-weight:normal;">
-
+<p>
 Savings Balance
-
 </p>
 
 
@@ -833,10 +948,8 @@ style="text-align:center;">
 </div>
 
 
-<p style="font-weight:normal;">
-
+<p>
 Account Number
-
 </p>
 
 
@@ -866,11 +979,10 @@ style="text-align:center;">
 </div>
 
 
-<p style="font-weight:normal;">
-
+<p>
 Transaction History
-
 </p>
+
 
 
 
@@ -923,6 +1035,7 @@ Deposit +$2,000,000
 </li>
 
 
+
 </ul>
 
 
@@ -944,12 +1057,16 @@ Deposit +$2,000,000
 
 
 
+
+
+
 <div id="deposit" class="page">
 
 
 <h2>
 🏦 Deposit Money
 </h2>
+
 
 
 <div class="card">
@@ -1002,12 +1119,15 @@ Back To Dashboard
 
 
 
+
+
 <div id="withdraw" class="page">
 
 
 <h2>
 Withdraw
 </h2>
+
 
 
 <input
@@ -1034,7 +1154,11 @@ Back To Dashboard
 
 </button>
 
-<script>
+
+
+</div>
+
+  <script>
 
 
 setTimeout(()=>{
@@ -1047,6 +1171,8 @@ showPage("welcome");
 
 
 
+
+
 function showPage(id){
 
 document.querySelectorAll(".page")
@@ -1056,7 +1182,9 @@ document.querySelectorAll(".page")
 document.getElementById(id)
 .classList.add("active");
 
+
 }
+
 
 
 
@@ -1072,6 +1200,8 @@ document.body.classList.toggle("dark");
 
 
 
+
+
 // LOGIN SYSTEM
 
 function loginUser(){
@@ -1080,7 +1210,9 @@ function loginUser(){
 let username =
 document.getElementById("loginUsername")
 .value
-.trim();
+.trim()
+.toLowerCase();
+
 
 
 let password =
@@ -1090,10 +1222,11 @@ document.getElementById("loginPass")
 
 
 
+
 if(
-username === "Jennifer James"
+username === "jennifer james"
 &&
-password === "615243"
+password === "JJ@615243"
 
 ){
 
@@ -1102,8 +1235,10 @@ document.getElementById("displayUser").innerHTML =
 "Owner: Jennifer James";
 
 
+
 document.getElementById("jointDisplay").innerHTML =
 "Joint Holder: Thomas Harold Samuels II";
+
 
 
 showPage("dashboard");
@@ -1128,6 +1263,8 @@ alert("Invalid Username or Password");
 
 
 
+
+
 function logout(){
 
 
@@ -1145,20 +1282,20 @@ showPage("welcome");
 
 
 
+
 function toggleJointFields(){
 
 
 let type =
-document.getElementById("accountType").value;
+document.getElementById("accountType")
+.value;
 
 
 
 if(type=="joint"){
 
 
-document.getElementById(
-"jointSection"
-)
+document.getElementById("jointSection")
 .style.display="block";
 
 
@@ -1167,9 +1304,7 @@ document.getElementById(
 else{
 
 
-document.getElementById(
-"jointSection"
-)
+document.getElementById("jointSection")
 .style.display="none";
 
 
@@ -1177,6 +1312,8 @@ document.getElementById(
 
 
 }
+
+
 
 
 
@@ -1193,6 +1330,7 @@ document
 let file=this.files[0];
 
 
+
 if(file){
 
 
@@ -1203,9 +1341,7 @@ let reader=new FileReader();
 reader.onload=function(e){
 
 
-document.getElementById(
-"profilePreview"
-)
+document.getElementById("profilePreview")
 .src=e.target.result;
 
 
@@ -1228,7 +1364,9 @@ reader.readAsDataURL(file);
 
 
 
+
 let balanceVisible=false;
+
 
 
 
@@ -1250,12 +1388,15 @@ document.getElementById("accountNumber");
 
 
 
+
 if(balanceVisible){
 
 
 current.innerHTML="********";
 
+
 savings.innerHTML="********";
+
 
 account.innerHTML="********";
 
@@ -1271,7 +1412,9 @@ else{
 
 current.innerHTML="$2,854,900.00";
 
+
 savings.innerHTML="$8,900.00";
+
 
 account.innerHTML="USD-456789123";
 
@@ -1283,6 +1426,7 @@ balanceVisible=true;
 
 
 }
+
 
 
 
@@ -1306,7 +1450,9 @@ alert(
 
 
 
+
 function submitWithdraw(){
+
 
 
 let amount =
@@ -1316,14 +1462,17 @@ document.getElementById("withdrawAmount")
 
 
 alert(
-"Withdrawal Request Submitted\nAmount: $" 
-+ amount +
+"Withdrawal Request Submitted\nAmount: $"
++
+amount
++
 "\nStatus: Pending"
 );
 
 
 
 }
+
 
 
 
@@ -1350,4 +1499,7 @@ alert(
 
 
 </script>
-</div>
+
+</body>
+
+</html>
